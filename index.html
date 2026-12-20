@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Tim Nuč – video montaža</title>
+<meta name="claude:search" content="Temen filmski portfolio video montažerja: video čez cel zaslon v ozadju, velik serifni naslov, trailerji, promocijski videi in reeli v drsnem traku ter predstavitev. Slog podoben strani za video produkcijo z zlato-rumenimi gumbi na črni podlagi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0b0b;--card:#161616;--line:#2a2a2a;--ink:#f3f3f3;--mute:#a3a3a3;--gold:linear-gradient(90deg,#fbe98a,#e2c13f)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.02;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(48px,8vw,104px)}
+h2{font-size:clamp(38px,5.4vw,68px)}
+h3{margin:0;font-size:21px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 14px;max-width:62ch}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(64px,9vw,120px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 28px;border-radius:999px;background:var(--gold);color:#111;font-weight:600;font-size:15px;border:0;cursor:pointer;font-family:inherit}
+.btn.line{background:transparent;color:var(--ink);border:1px solid #555}
+
+nav{position:fixed;inset:0 0 auto;z-index:5;background:linear-gradient(#000c,#0000)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:72px;gap:16px}
+.logo{font-weight:700;font-size:19px;letter-spacing:.01em}
+.logo span{background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+.links{display:flex;gap:28px;font-size:14px;color:#ddd}
+@media(max-width:760px){.links{display:none}}
+
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;overflow:hidden}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.38}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#0000 30%,#000a 80%),linear-gradient(#0000 60%,var(--bg))}
+.hero .wrap{position:relative;z-index:1;padding-block:120px 80px}
+.hero p{margin:24px auto 34px;font-size:clamp(17px,1.7vw,20px);color:#e2e2e2}
+.hero .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+.intro{text-align:center}
+.intro p{margin:22px auto 0;color:var(--mute);font-size:18px}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+@media(max-width:980px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stats div{border:1px solid var(--line);border-radius:22px;padding:28px 22px;background:var(--card)}
+.stats b{display:block;font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(44px,5vw,64px);line-height:1}
+.stats span{color:var(--mute);font-size:14px}
+@media(max-width:700px){.stats{grid-template-columns:minmax(0,1fr)}}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;overflow:hidden}
+.card video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.card .txt{padding:24px 26px 28px}
+.who{font-size:13px;color:#e2c13f;font-weight:600;margin-bottom:8px}
+.card p{color:var(--mute);font-size:15px;margin:10px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chips span{font-size:13px;border:1px solid #3a3a3a;padding:5px 12px;border-radius:999px;color:#ddd}
+.big{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr)}
+.big .txt{display:flex;flex-direction:column;justify-content:center;padding:34px}
+@media(max-width:860px){.big{grid-template-columns:minmax(0,1fr)}}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:24px;margin-top:24px}
+.head{margin-bottom:40px}
+.head p{color:var(--mute);margin-top:16px}
+
+.rail{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.reel{flex:0 0 clamp(240px,26vw,300px);scroll-snap-align:start}
+.reel video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:22px;background:#000;display:block;border:1px solid var(--line)}
+.reel h3{font-size:17px;margin-top:14px}
+.reel p{color:var(--mute);font-size:14px;margin:2px 0 0}
+.railnav{display:flex;gap:10px}
+.railnav button{width:48px;height:48px;border-radius:50%;border:1px solid #444;background:transparent;color:var(--ink);font-size:20px;cursor:pointer}
+.rowhead{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:34px}
+
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,72px);align-items:start}
+.about p{color:#cfcfcf}
+@media(max-width:860px){.about{grid-template-columns:minmax(0,1fr)}}
+.svc{display:grid;gap:14px}
+.svc div{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:22px 24px}
+.svc p{color:var(--mute);font-size:14px;margin:6px 0 0}
+
+.end{text-align:center;border-top:1px solid var(--line)}
+.end p{margin:22px auto 30px;color:var(--mute)}
+.end .name{font-weight:600;color:var(--ink);font-size:19px}
+footer{padding:26px 0;color:#777;font-size:13px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+:focus-visible{outline:2px solid #e2c13f;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="logo" href="#top">TIM NUČ <span>·</span> video</a>
+  <div class="links"><a href="#trailerji">Trailerji</a><a href="#serija">Serija</a><a href="#promo">Promo</a><a href="#reeli">Reeli</a><a href="#o-meni">O meni</a></div>
+  <a class="btn" href="#kontakt">Kontakt</a>
+</div></nav>
+
+<header class="hero" id="top">
+  <video src="video/jure-ozadje.mp4" poster="video/jure-ozadje.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+  <div class="wrap">
+    <h1>Montaža z občutkom<br>za zgodbo</h1>
+    <p>Trailerji, video podkasti, promocijski videi in reeli. DaVinci Resolve Studio, od posnetka do končnega izvoza.</p>
+    <div class="cta"><a class="btn" href="#trailerji">Poglej dela</a><a class="btn line" href="#o-meni">O meni</a></div>
+  </div>
+</header>
+
+<section class="band intro"><div class="wrap">
+  <h2>Tri leta reelov v tujini.<br>Danes filmska montaža doma.</h2>
+  <p>Video produkcija za katoliške medije v Sloveniji: Družina in življenje, Družina, Založba Emanuel, film Presveto Srce.</p>
+  <div class="stats">
+    <div><b>3 leta</b><span>reel vsebin in travel contenta v tujini</span></div>
+    <div><b>3</b><span>redni video podkasti: Odnosi so zakon, KEFA, Reflektor</span></div>
+    <div><b>6 mio+</b><span>ogledov vsebin Družine in življenja v letu 2026</span></div>
+    <div><b>50+</b><span>video pričevanj, posnetih in zmontiranih za Založbo Emanuel</span></div>
+  </div>
+</div></section>
+
+<section class="band" id="trailerji" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Trailerji podkastov</h2><p>Iz ure in pol pogovora 60 sekund, ki pritegnejo.</p></div>
+  <article class="card big">
+    <video src="video/jure.mp4" poster="video/jure.jpg" controls preload="none" playsinline></video>
+    <div class="txt">
+      <div class="who">Družina in življenje · Odnosi so zakon</div>
+      <h3>Trailer: Jure Laharnar (Underdog)</h3>
+      <p>Izjave na takt glasbe in filmski B-roll. Vizualni efekti v Fusionu (DaVinci Resolve): ključne besede (Blišč, Ona, Bolečino, Nujno) so vstavljene v prostor kadra, kot da so del prizora.</p>
+      <div class="chips"><span>Montaža</span><span>Fusion VFX</span><span>Zvok</span><span>Podnapisi</span></div>
+    </div>
+  </article>
+  <article class="card big" style="margin-top:24px">
+    <video src="video/urankar.mp4" poster="video/urankar.jpg" controls preload="none" playsinline></video>
+    <div class="txt">
+      <div class="who">Družina in življenje · Odnosi so zakon</div>
+      <h3>Trailer: David Urankar</h3>
+      <p>Izbor izjav na takt glasbe, filmski B-roll in podnapisi. Vizualni efekti so narejeni v Fusionu (DaVinci Resolve): animirane fotografije in svetlobni prehodi.</p>
+      <div class="chips"><span>Montaža</span><span>Fusion VFX</span><span>Zvok</span><span>Podnapisi</span></div>
+    </div>
+  </article>
+</div></section>
+
+<section class="band" id="serija" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Serija: 50+ vprašanj</h2><p>Snemanje in montaža celotne serije video pričevanj.</p></div>
+  <article class="card big">
+    <video src="video/emanuel-trailer.mp4" poster="video/emanuel-trailer.jpg" controls preload="none" playsinline></video>
+    <div class="txt">
+      <div class="who">Založba Emanuel · 2026</div>
+      <h3>50+ vprašanj o življenju in ljubezni</h3>
+      <p>Več kot 50 video pričevanj mladih za knjigo za generacijo Z. Vsako vprašanje v knjigi ima QR kodo do videa na YouTubu. Vse videe sem posnel z dvema kamerama in zmontiral, z animiranimi napisi in podnapisi.</p>
+      <div class="chips"><span>Snemanje</span><span>Montaža</span><span>Napisi</span><span>Serija</span></div>
+    </div>
+  </article>
+</div></section>
+
+<section class="band" id="promo" style="padding-top:0"><div class="wrap">
+  <div class="head"><h2>Promo in zbiranje sredstev</h2><p>Za organizacije, ki gradijo skupnost in zbirajo podporo.</p></div>
+  <div class="two">
+    <article class="card">
+      <video src="video/diz-promo-2025.mp4" poster="video/diz-promo-2025.jpg" controls preload="none" playsinline></video>
+      <div class="txt"><div class="who">Družina in življenje · 2025</div><h3>Promocijski video DiŽ</h3>
+      <p>Predstavitev skupnosti, ki pomaga zakoncem in družinam: dogodki, pričevanja in pripoved, ki povabi zraven.</p></div>
+    </article>
+    <article class="card">
+      <video src="video/diz-donatorji-2026.mp4" poster="video/diz-donatorji-2026.jpg" controls preload="none" playsinline></video>
+      <div class="txt"><div class="who">Družina in življenje · 2026</div><h3>Video za donatorje</h3>
+      <p>Prošnja za sredstva za video produkcijo, predvajana na srečanju podjetnikov. Rezultati leta so prikazani z animiranimi grafikami, video se konča s povabilom k podpori.</p></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="band" id="reeli" style="padding-top:0"><div class="wrap">
+  <div class="rowhead"><div><h2>Reeli</h2><p style="color:var(--mute);margin-top:16px">Hook v prvih sekundah, rez na glasbo, podnapisi.</p></div>
+    <div class="railnav"><button id="prev" aria-label="Nazaj">←</button><button id="next" aria-label="Naprej">→</button></div></div>
+  <div class="rail" id="rail">
+    <div class="reel"><video src="video/presveto-srce.mp4" poster="video/presveto-srce.jpg" controls preload="none" playsinline></video><h3>Presveto Srce</h3><p>Trailer filma za družbena omrežja</p></div>
+    <div class="reel"><video src="video/kefa-angeli.mp4" poster="video/kefa-angeli.jpg" controls preload="none" playsinline></video><h3>KEFA · Angeli</h3><p>Reel iz božične devetdnevnice</p></div>
+    <div class="reel"><video src="video/nsi.mp4" poster="video/nsi.jpg" controls preload="none" playsinline></video><h3>NSi Logatec</h3><p>Trailer kampanje</p></div>
+    <div class="reel"><video src="video/lake.mp4" poster="video/lake.jpg" controls preload="none" playsinline></video><h3>Travel</h3><p>Potovalni reel</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="o-meni" style="padding-top:0"><div class="wrap about">
+  <div>
+    <h2>Pozdravljeni,<br>sem Tim.</h2>
+    <p style="margin-top:26px">Pred prihodom v Družino in življenje sem tri leta v tujini ustvarjal reel vsebine: kako ujeti pozornost v prvih sekundah in doseči čim več ljudi. Veliko sem potoval in snemal travel content.</p>
+    <p>Danes montiram video podkaste, trailerje, promocijske videe in reele. Najbolj me privlači cinematičen film, z lepo svetlobo, mirnimi kadri in zgodbo, ki se dotakne.</p>
+    <p>Delam kot samostojni podjetnik, projektno, ko je potreba, na daljavo ali na lokaciji.</p>
+  </div>
+  <div class="svc">
+    <div><h3>Montaža</h3><p>Trailerji, podkasti z več kamerami, dokumentarne in promocijske vsebine.</p></div>
+    <div><h3>Reeli</h3><p>Hooki, tempo in podnapisi za Instagram, TikTok in YouTube Shorts.</p></div>
+    <div><h3>Zvok</h3><p>Čist glas in enakomerna glasnost za YouTube in TV.</p></div>
+    <div><h3>Grafike in VFX</h3><p>Napisi, animacije in efekti v Fusionu (DaVinci Resolve).</p></div>
+  </div>
+</div></section>
+
+<section class="band end" id="kontakt"><div class="wrap">
+  <h2>Ustvarimo nekaj skupaj</h2>
+  <p>Na voljo sem za projektno delo: montažo, trailerje, promocijske videe in reele.</p>
+  <div class="cta" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:26px"><a class="btn" href="mailto:tim.nuc@gmail.com">tim.nuc@gmail.com</a><a class="btn line" href="tel:+38651258770">051 258 770</a></div>
+  <div class="name">Tim Nuč · Frame &amp; Flow s.p.</div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Tim Nuč</span><span>Video montaža · DaVinci Resolve Studio</span></div></footer>
+
+<script>
+{
+  const vids=[...document.querySelectorAll('video[controls]')];
+  for(const v of vids) v.addEventListener('play',()=>{for(const o of vids) if(o!==v) o.pause()});
+  const rail=document.getElementById('rail');
+  const step=d=>{const c=rail.querySelector('.reel');rail.scrollBy({left:d*(c.offsetWidth+20),behavior:'smooth'})};
+  document.getElementById('prev').addEventListener('click',()=>step(-1));
+  document.getElementById('next').addEventListener('click',()=>step(1));
+  rail.tabIndex=0;
+  rail.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
+}
+</script>
+</body>
+</html>
